@@ -1,0 +1,35 @@
+# Kim Angelo Tanong
+
+**Software Developer · Founder of TetraBit IT Solutions**  
+Pasig City, Philippines
+
+I build software for education and business operations, with a focus on web applications, attendance systems, and practical tools for managing data and infrastructure.
+
+[Portfolio](https://kimangelotanong.pages.dev/) · [TetraBit IT Solutions](https://tetrabit.pages.dev/)
+
+## What I work on
+
+- **Web development** — custom websites, portals, dashboards, and business workflows.
+- **Education systems** — attendance tracking, school portals, learning management systems, and education management tools.
+- **Developer tools** — Python utilities for data validation, privacy-conscious logging, and system monitoring.
+- **IoT** — firmware development and connected devices.
+
+## Selected repositories
+
+| Project | Focus |
+| --- | --- |
+| [Attendance Record Integrity](https://github.com/kimtanong/attendance-record-integrity) | Validate roster-style attendance exports and identify discrepancies. |
+| [Linux System Observer](https://github.com/kimtanong/linux-system-observer) | Observe Linux system health. |
+| [Network Health Monitor](https://github.com/kimtanong/network-health-monitor) | Monitor network health. |
+| [Privacy Log Sanitizer](https://github.com/kimtanong/privacy-log-sanitizer) | Reduce sensitive information in logs. |
+
+## TetraBit IT Solutions
+
+Through TetraBit, I develop tailored software for schools and businesses, including automated attendance systems, web portals, learning platforms, and kiosk dashboards. The company officially launched in 2025.
+
+Explore the company’s work at [tetrabit.pages.dev](https://tetrabit.pages.dev/).
+
+## Connect
+
+- [Personal portfolio](https://kimangelotanong.pages.dev/)
+- [Business inquiries](mailto:tetrabit.services@gmail.com)
