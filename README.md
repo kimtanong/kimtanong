@@ -1,7 +1,9 @@
 # Kim Angelo Tanong
 
-**Software Developer · Founder of TetraBit IT Solutions**  
+**Software Developer · Founder of TetraBit IT Solutions · Owner of BLK Cellphone Services**  
 Pasig City, Philippines
+
+Also known professionally as **Kim Tanong**.
 
 I build software for education and business operations, with a focus on web applications, attendance systems, and practical tools for managing data and infrastructure.
 
@@ -22,6 +24,10 @@ I build software for education and business operations, with a focus on web appl
 | [Linux System Observer](https://github.com/kimtanong/linux-system-observer) | Observe Linux system health. |
 | [Network Health Monitor](https://github.com/kimtanong/network-health-monitor) | Monitor network health. |
 | [Privacy Log Sanitizer](https://github.com/kimtanong/privacy-log-sanitizer) | Reduce sensitive information in logs. |
+
+## Open-source contributions
+
+- [NetBox Labs — NetBox MCP Server #254](https://github.com/netboxlabs/netbox-mcp-server/pull/254) — documented browser CORS configuration, including allowed origins, CLI options and the distinction between CORS and authentication. Merged upstream on December 18, 2026.
 
 ## TetraBit IT Solutions
 
