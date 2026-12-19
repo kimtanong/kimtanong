@@ -18,12 +18,12 @@ I build software for education and business operations, with a focus on web appl
 
 ## Selected repositories
 
-| Project | Focus |
-| --- | --- |
-| [Attendance Record Integrity](https://github.com/kimtanong/attendance-record-integrity) | Validate roster-style attendance exports and identify discrepancies. |
-| [Linux System Observer](https://github.com/kimtanong/linux-system-observer) | Observe Linux system health. |
-| [Network Health Monitor](https://github.com/kimtanong/network-health-monitor) | Monitor network health. |
-| [Privacy Log Sanitizer](https://github.com/kimtanong/privacy-log-sanitizer) | Reduce sensitive information in logs. |
+| Project | Focus | Package |
+| --- | --- | --- |
+| [Attendance Record Integrity](https://github.com/kimtanong/attendance-record-integrity) | Validate roster-style attendance exports and identify discrepancies. | [PyPI](https://pypi.org/project/attendance-record-integrity/) |
+| [Linux System Observer](https://github.com/kimtanong/linux-system-observer) | Observe Linux system health. | [PyPI](https://pypi.org/project/linux-system-observer/) |
+| [Network Health Monitor](https://github.com/kimtanong/network-health-monitor) | Monitor network health. | [PyPI](https://pypi.org/project/network-health-monitor/) |
+| [Privacy Log Sanitizer](https://github.com/kimtanong/privacy-log-sanitizer) | Reduce sensitive information in logs. | [PyPI](https://pypi.org/project/privacy-log-sanitizer/) |
 
 ## Open-source contributions
 
