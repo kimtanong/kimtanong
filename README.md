@@ -1,41 +1,63 @@
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Kim Angelo Tanong — Software Developer. Digital portfolio." />
+</p>
+
 # Kim Angelo Tanong
 
-**Software Developer · Founder of TetraBit IT Solutions · Owner of BLK Cellphone Services**  
-Pasig City, Philippines
+**Software Developer · Founder of TetraBit IT Solutions · Owner of BLK Cellphone Services**
 
-Also known professionally as **Kim Tanong**.
+Based in Pasig City, Philippines · Also known professionally as **Kim Tanong**.
 
-I build software for education and business operations, with a focus on web applications, attendance systems, and practical tools for managing data and infrastructure.
+[Personal portfolio](https://kimangelotanong.pages.dev/) · [TetraBit IT Solutions](https://tetrabit.pages.dev/) · [Technical writing](https://dev.to/kimtanong)
 
-[Portfolio](https://kimangelotanong.pages.dev/) · [TetraBit IT Solutions](https://tetrabit.pages.dev/)
+---
 
-## What I work on
+## 01 / Engineering focus
 
-- **Web development** — custom websites, portals, dashboards, and business workflows.
-- **Education systems** — attendance tracking, school portals, learning management systems, and education management tools.
-- **Developer tools** — Python utilities for data validation, privacy-conscious logging, and system monitoring.
-- **IoT** — firmware development and connected devices.
+I develop practical software for education and business operations, with an emphasis on maintainability, privacy and useful automation.
 
-## Selected repositories
+| Domain | Work |
+| :--- | :--- |
+| Web engineering | Websites, portals, dashboards and business workflows |
+| Education technology | Attendance systems, learner records, school portals and learning platforms |
+| Developer tooling | Python utilities, data validation, diagnostics and privacy-conscious logging |
+| Embedded systems | IoT firmware and defensive network observation |
 
-| Project | Focus | Package |
-| --- | --- | --- |
-| [Attendance Record Integrity](https://github.com/kimtanong/attendance-record-integrity) | Validate roster-style attendance exports and identify discrepancies. | [PyPI](https://pypi.org/project/attendance-record-integrity/) |
-| [Linux System Observer](https://github.com/kimtanong/linux-system-observer) | Observe Linux system health. | [PyPI](https://pypi.org/project/linux-system-observer/) |
-| [Network Health Monitor](https://github.com/kimtanong/network-health-monitor) | Monitor network health. | [PyPI](https://pypi.org/project/network-health-monitor/) |
-| [Privacy Log Sanitizer](https://github.com/kimtanong/privacy-log-sanitizer) | Reduce sensitive information in logs. | [PyPI](https://pypi.org/project/privacy-log-sanitizer/) |
+## 02 / Open-source portfolio
 
-## Open-source contributions
+| Project | Purpose |
+| :--- | :--- |
+| [Attendance Record Integrity](https://github.com/kimtanong/attendance-record-integrity) | Validate attendance exports and identify record discrepancies · [PyPI](https://pypi.org/project/attendance-record-integrity/) |
+| [Linux System Observer](https://github.com/kimtanong/linux-system-observer) | Observe Linux system health · [PyPI](https://pypi.org/project/linux-system-observer/) |
+| [Network Health Monitor](https://github.com/kimtanong/network-health-monitor) | Monitor network health · [PyPI](https://pypi.org/project/network-health-monitor/) |
+| [Privacy Log Sanitizer](https://github.com/kimtanong/privacy-log-sanitizer) | Reduce sensitive information in logs · [PyPI](https://pypi.org/project/privacy-log-sanitizer/) |
+| [SEO Diagnostics](https://github.com/kimtanong/seo-diagnostics) | Website SEO diagnostics |
+| [Minimal Web Templates](https://github.com/kimtanong/minimal-web-templates) | Lightweight static website starters |
+| [Smart Backup](https://github.com/kimtanong/smart-backup) | Backup tooling |
+| [Developer Workspace CLI](https://github.com/kimtanong/developer-workspace-cli) | Developer workspace utilities |
+| [S3 Wireless Survey](https://github.com/kimtanong/s3-wireless-survey) | ESP32-S3 wireless observation |
+| [ESP32 BLE Observer](https://github.com/kimtanong/esp32-ble-observer) | Bluetooth Low Energy observation |
 
-- [NetBox Labs — NetBox MCP Server #254](https://github.com/netboxlabs/netbox-mcp-server/pull/254) — documented browser CORS configuration, including allowed origins, CLI options and the distinction between CORS and authentication. Merged upstream on December 18, 2026.
+[Explore all repositories](https://github.com/kimtanong?tab=repositories)
 
-## TetraBit IT Solutions
+## 03 / Upstream contributions
 
-Through TetraBit, I develop tailored software for schools and businesses, including automated attendance systems, web portals, learning platforms, and kiosk dashboards. The company officially launched in 2025.
+**NetBox Labs · NetBox MCP Server**
 
-Explore the company’s work at [tetrabit.pages.dev](https://tetrabit.pages.dev/).
+[PR #254 — Document browser CORS configuration](https://github.com/netboxlabs/netbox-mcp-server/pull/254)
 
-## Connect
+Merged upstream on December 18, 2026. Covers allowed origins, CLI options and the distinction between CORS and authentication.
 
-- [Personal portfolio](https://kimangelotanong.pages.dev/)
-- [Business inquiries](mailto:tetrabit.services@gmail.com)
+## 04 / TetraBit IT Solutions
+
+Founded and officially launched in 2025, TetraBit IT Solutions develops tailored software for schools and businesses, including automated attendance systems, web portals, learning platforms and kiosk dashboards.
+
+[Explore TetraBit IT Solutions](https://tetrabit.pages.dev/)
+
+---
+
+## 05 / Connect
+
+[Personal portfolio](https://kimangelotanong.pages.dev/) · [Technical writing](https://dev.to/kimtanong) · [Business inquiries](mailto:tetrabit.services@gmail.com)
+
+<p align="center"><sub>Kim Angelo Tanong / Software Development &amp; Open Source</sub></p>
