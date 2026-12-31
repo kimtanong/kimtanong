@@ -1,63 +1,34 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Kim Angelo Tanong — Software Developer. Digital portfolio." />
-</p>
+<a href="https://kimangelotanong.pages.dev/"><img src="./assets/profile-banner.svg" width="100%" alt="Kim Angelo Tanong · Software Developer · View my portfolio"></a>
 
-# Kim Angelo Tanong
+[Portfolio](https://kimangelotanong.pages.dev/) · [TetraBit](https://tetrabit.pages.dev/) · [Technical writing](https://dev.to/kimtanong) · [Contact](mailto:tetrabit.services@gmail.com)
 
-**Software Developer · Founder of TetraBit IT Solutions · Owner of BLK Cellphone Services**
+I'm **Kim Angelo Tanong**, a software developer in Pasig City, Philippines. I founded [TetraBit IT Solutions](https://tetrabit.pages.dev/about) in **2025**. I build attendance systems, school portals and firmware for connected devices. I've also run BLK Cellphone Services since 2023.
 
-Based in Pasig City, Philippines · Also known professionally as **Kim Tanong**.
+## Selected projects
 
-[Personal portfolio](https://kimangelotanong.pages.dev/) · [TetraBit IT Solutions](https://tetrabit.pages.dev/) · [Technical writing](https://dev.to/kimtanong)
+Two attendance files can have the same number of rows and still list different students. That's the problem behind [**Attendance Record Integrity**](https://github.com/kimtanong/attendance-record-integrity). It compares a school roster with an attendance export, one student ID at a time.
 
----
+[Try the Python package](https://pypi.org/project/attendance-record-integrity/) · [Read why headcounts fall short](https://dev.to/kimtanong/why-accurate-student-attendance-records-require-more-than-matching-headcounts-ogf)
 
-## 01 / Engineering focus
+| Developer tools | What they do |
+| --- | --- |
+| [Privacy Log Sanitizer](https://github.com/kimtanong/privacy-log-sanitizer) | Turn JSON logs into event and severity counts, leaving out identities and messages. [PyPI](https://pypi.org/project/privacy-log-sanitizer/) |
+| [Linux System Observer](https://github.com/kimtanong/linux-system-observer) | Check resource usage against thresholds without root access. [PyPI](https://pypi.org/project/linux-system-observer/) |
+| [Network Health Monitor](https://github.com/kimtanong/network-health-monitor) | Check HTTP and HTTPS endpoints and get a JSON availability report. [PyPI](https://pypi.org/project/network-health-monitor/) |
 
-I develop practical software for education and business operations, with an emphasis on maintainability, privacy and useful automation.
+<details>
+<summary><strong>More projects in web development, automation and ESP32 firmware</strong></summary>
 
-| Domain | Work |
-| :--- | :--- |
-| Web engineering | Websites, portals, dashboards and business workflows |
-| Education technology | Attendance systems, learner records, school portals and learning platforms |
-| Developer tooling | Python utilities, data validation, diagnostics and privacy-conscious logging |
-| Embedded systems | IoT firmware and defensive network observation |
+- **Web** · [SEO Diagnostics](https://github.com/kimtanong/seo-diagnostics) and [Minimal Web Templates](https://github.com/kimtanong/minimal-web-templates)
+- **Automation** · [Smart Backup](https://github.com/kimtanong/smart-backup) and [Developer Workspace CLI](https://github.com/kimtanong/developer-workspace-cli)
+- **Firmware** · [S3 Wireless Survey](https://github.com/kimtanong/s3-wireless-survey) and [ESP32 BLE Observer](https://github.com/kimtanong/esp32-ble-observer)
 
-## 02 / Open-source portfolio
+</details>
 
-| Project | Purpose |
-| :--- | :--- |
-| [Attendance Record Integrity](https://github.com/kimtanong/attendance-record-integrity) | Validate attendance exports and identify record discrepancies · [PyPI](https://pypi.org/project/attendance-record-integrity/) |
-| [Linux System Observer](https://github.com/kimtanong/linux-system-observer) | Observe Linux system health · [PyPI](https://pypi.org/project/linux-system-observer/) |
-| [Network Health Monitor](https://github.com/kimtanong/network-health-monitor) | Monitor network health · [PyPI](https://pypi.org/project/network-health-monitor/) |
-| [Privacy Log Sanitizer](https://github.com/kimtanong/privacy-log-sanitizer) | Reduce sensitive information in logs · [PyPI](https://pypi.org/project/privacy-log-sanitizer/) |
-| [SEO Diagnostics](https://github.com/kimtanong/seo-diagnostics) | Website SEO diagnostics |
-| [Minimal Web Templates](https://github.com/kimtanong/minimal-web-templates) | Lightweight static website starters |
-| [Smart Backup](https://github.com/kimtanong/smart-backup) | Backup tooling |
-| [Developer Workspace CLI](https://github.com/kimtanong/developer-workspace-cli) | Developer workspace utilities |
-| [S3 Wireless Survey](https://github.com/kimtanong/s3-wireless-survey) | ESP32-S3 wireless observation |
-| [ESP32 BLE Observer](https://github.com/kimtanong/esp32-ble-observer) | Bluetooth Low Energy observation |
+## Open-source contribution
 
-[Explore all repositories](https://github.com/kimtanong?tab=repositories)
+**[NetBox Labs · NetBox MCP Server #254](https://github.com/netboxlabs/netbox-mcp-server/pull/254)** · Merged December 18, 2026
 
-## 03 / Upstream contributions
+I documented how to configure allowed origins for browser clients and explained why CORS settings don't replace authentication.
 
-**NetBox Labs · NetBox MCP Server**
-
-[PR #254 — Document browser CORS configuration](https://github.com/netboxlabs/netbox-mcp-server/pull/254)
-
-Merged upstream on December 18, 2026. Covers allowed origins, CLI options and the distinction between CORS and authentication.
-
-## 04 / TetraBit IT Solutions
-
-Founded and officially launched in 2025, TetraBit IT Solutions develops tailored software for schools and businesses, including automated attendance systems, web portals, learning platforms and kiosk dashboards.
-
-[Explore TetraBit IT Solutions](https://tetrabit.pages.dev/)
-
----
-
-## 05 / Connect
-
-[Personal portfolio](https://kimangelotanong.pages.dev/) · [Technical writing](https://dev.to/kimtanong) · [Business inquiries](mailto:tetrabit.services@gmail.com)
-
-<p align="center"><sub>Kim Angelo Tanong / Software Development &amp; Open Source</sub></p>
+[Browse all repositories](https://github.com/kimtanong?tab=repositories) · [My tech stack](https://kimangelotanong.pages.dev/#skills)
