@@ -15,6 +15,7 @@ Two attendance files can have the same number of rows and still list different s
 | [Privacy Log Sanitizer](https://github.com/kimtanong/privacy-log-sanitizer) | Turn JSON logs into event and severity counts, leaving out identities and messages. [PyPI](https://pypi.org/project/privacy-log-sanitizer/) |
 | [Linux System Observer](https://github.com/kimtanong/linux-system-observer) | Check resource usage against thresholds without root access. [PyPI](https://pypi.org/project/linux-system-observer/) |
 | [Network Health Monitor](https://github.com/kimtanong/network-health-monitor) | Check HTTP and HTTPS endpoints and get a JSON availability report. [PyPI](https://pypi.org/project/network-health-monitor/) |
+| [Static Site Preflight](https://github.com/kimtanong/static-site-preflight) | Inspect static deployment folders for potentially sensitive artifacts and unsafe filesystem entries before uploading. |
 
 <details>
 <summary><strong>More projects in web development, automation and ESP32 firmware</strong></summary>
